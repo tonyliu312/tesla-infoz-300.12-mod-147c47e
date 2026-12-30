@@ -1,0 +1,949 @@
+{
+ "files": {
+  "libQtCarGUI.so.1.0.0": {
+   "size": 87850936,
+   "sha256": "f71a422457af6ca6bdd65929c5cbb8eeb72d656dc893617b815f810ce9c6cee7"
+  },
+  "libQtCarVAPI.so.1.0.0": {
+   "size": 14616344,
+   "sha256": "e69d98d35dbd3737297c43848bd4f034d1d4e526d9f90687966c86a3e213d66c"
+  },
+  "libQtCarUtils.so.1.0.0": {
+   "size": 5438072,
+   "sha256": "6a7ec8270694378a2006ba78865a8d14be081228cbbb01fdba325bb3830f64ab"
+  },
+  "QtCarServer": {
+   "size": 22433000,
+   "sha256": "2dc26f79d095cf770f61012e18d5f558a5f1e6026040ccf9511b8d30d28d2a3a"
+  }
+ },
+ "patches": [
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63984896,
+   "old": "4157415641554154",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils13hasFSDControlEv",
+   "symbol": "_ZN12VehicleUtils13hasFSDControlEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63970928,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv",
+   "symbol": "_ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63847264,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils9hasFsdAppEv",
+   "symbol": "_ZN12VehicleUtils9hasFsdAppEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63994528,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils15allowFSDControlEv",
+   "symbol": "_ZN12VehicleUtils15allowFSDControlEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63850112,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils18allowAutoEnableFsdEv",
+   "symbol": "_ZN12VehicleUtils18allowAutoEnableFsdEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63993424,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils19hasStartFsdFromParkEv",
+   "symbol": "_ZN12VehicleUtils19hasStartFsdFromParkEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63993856,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv",
+   "symbol": "_ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63993696,
+   "old": "4156534883ec2864",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv",
+   "symbol": "_ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63994016,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils25hasFsdDestinationBehaviorEv",
+   "symbol": "_ZN12VehicleUtils25hasFsdDestinationBehaviorEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47030848,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils23startFsdFromParkEnabledEv",
+   "symbol": "_ZN8DasUtils23startFsdFromParkEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47029488,
+   "old": "55534883ec286448",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils18hasFullSelfDrivingEv",
+   "symbol": "_ZN8DasUtils18hasFullSelfDrivingEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47029616,
+   "old": "55534883ec286448",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils22fullSelfDrivingEnabledEv",
+   "symbol": "_ZN8DasUtils22fullSelfDrivingEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7694848,
+   "old": "4157415641554154",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils13hasFSDControlEv",
+   "symbol": "_ZN12VehicleUtils13hasFSDControlEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7680880,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv",
+   "symbol": "_ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7557216,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils9hasFsdAppEv",
+   "symbol": "_ZN12VehicleUtils9hasFsdAppEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7704480,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils15allowFSDControlEv",
+   "symbol": "_ZN12VehicleUtils15allowFSDControlEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7560064,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils18allowAutoEnableFsdEv",
+   "symbol": "_ZN12VehicleUtils18allowAutoEnableFsdEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7703376,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils19hasStartFsdFromParkEv",
+   "symbol": "_ZN12VehicleUtils19hasStartFsdFromParkEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7703808,
+   "old": "415455534883ec20",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv",
+   "symbol": "_ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7703648,
+   "old": "4156534883ec2864",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv",
+   "symbol": "_ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7703968,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN12VehicleUtils25hasFsdDestinationBehaviorEv",
+   "symbol": "_ZN12VehicleUtils25hasFsdDestinationBehaviorEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7970432,
+   "old": "4155415455534883",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils23startFsdFromParkEnabledEv",
+   "symbol": "_ZN8DasUtils23startFsdFromParkEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7969072,
+   "old": "55534883ec286448",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils18hasFullSelfDrivingEv",
+   "symbol": "_ZN8DasUtils18hasFullSelfDrivingEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7969200,
+   "old": "55534883ec286448",
+   "new": "b001c39090",
+   "group": "fsd-control",
+   "label": "_ZN8DasUtils22fullSelfDrivingEnabledEv",
+   "symbol": "_ZN8DasUtils22fullSelfDrivingEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63931344,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "vent-intro",
+   "label": "_ZN12VehicleUtils19supportsVentShutoffEv",
+   "symbol": "_ZN12VehicleUtils19supportsVentShutoffEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63828496,
+   "old": "55534883",
+   "new": "b001c39090",
+   "group": "vent-intro",
+   "label": "_ZN12VehicleUtils20supportsVehicleIntroEv",
+   "symbol": "_ZN12VehicleUtils20supportsVehicleIntroEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47276720,
+   "old": "415455534883ec2064488b",
+   "new": "b001c39090909090909090909090",
+   "group": "theater-video",
+   "label": "_ZN14TheaterManager14theaterAllowedEi",
+   "symbol": "_ZN14TheaterManager14theaterAllowedEi"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 53520176,
+   "old": "4156534883ec",
+   "new": "b801000000c3",
+   "group": "theater-video",
+   "label": "_ZN12VideoManager28allowVideoPlaybackInAllGearsEv",
+   "symbol": "_ZN12VideoManager28allowVideoPlaybackInAllGearsEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63842880,
+   "old": "4156534883ec28",
+   "new": "b001c3909090",
+   "group": "theater-video",
+   "label": "_ZN12VehicleUtils27fullscreenAppsInGearAllowedEv",
+   "symbol": "_ZN12VehicleUtils27fullscreenAppsInGearAllowedEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 40050928,
+   "old": "41564155",
+   "new": "31c0c390",
+   "group": "ota-hide",
+   "label": "_ZN20SoftwareInstallPopup9canUpdateEv",
+   "symbol": "_ZN20SoftwareInstallPopup9canUpdateEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 44666000,
+   "old": "41554154",
+   "new": "c3909090",
+   "group": "ota-hide",
+   "label": "_ZN21SoftwareUpdateManager11gearChangedEv",
+   "symbol": "_ZN21SoftwareUpdateManager11gearChangedEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 40703063,
+   "old": "0f95c2",
+   "new": "31d290",
+   "group": "ota-hide",
+   "label": "ScheduleStatusBarItem::updateAvailableChanged setne->0",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 55241593,
+   "old": "400f9fc6",
+   "new": "31f69090",
+   "group": "ota-hide",
+   "label": "SoftwareUpdateStatusItem::updateIcon setg->0",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 55732208,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN14WebCamSettings11isAvailableEv",
+   "symbol": "_ZN14WebCamSettings11isAvailableEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63903152,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv",
+   "symbol": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63903552,
+   "old": "4156534883",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils16hasWebcamFeatureEv",
+   "symbol": "_ZN12VehicleUtils16hasWebcamFeatureEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63858208,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22hasMobileDashcamViewerEv",
+   "symbol": "_ZN12VehicleUtils22hasMobileDashcamViewerEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63858336,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv",
+   "symbol": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63903280,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSummonEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSummonEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63903920,
+   "old": "4154554531",
+   "new": "b000c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv",
+   "symbol": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63953664,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63953712,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63902304,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSelfieEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSelfieEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63856848,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20isCabinCameraEnabledEv",
+   "symbol": "_ZN12VehicleUtils20isCabinCameraEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63858864,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils23remotePhotoboothEnabledEv",
+   "symbol": "_ZN12VehicleUtils23remotePhotoboothEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7613104,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv",
+   "symbol": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7613504,
+   "old": "4156534883",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils16hasWebcamFeatureEv",
+   "symbol": "_ZN12VehicleUtils16hasWebcamFeatureEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7568160,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22hasMobileDashcamViewerEv",
+   "symbol": "_ZN12VehicleUtils22hasMobileDashcamViewerEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7568288,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv",
+   "symbol": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7613232,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSummonEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSummonEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7613872,
+   "old": "4154554531",
+   "new": "b000c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv",
+   "symbol": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7663616,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7663664,
+   "old": "4883ec08e8",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7612256,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSelfieEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSelfieEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7566800,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20isCabinCameraEnabledEv",
+   "symbol": "_ZN12VehicleUtils20isCabinCameraEnabledEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7568816,
+   "old": "e9",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils23remotePhotoboothEnabledEv",
+   "symbol": "_ZN12VehicleUtils23remotePhotoboothEnabledEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12733312,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv",
+   "symbol": "_ZN12VehicleUtils21hasWebcamCapabilitiesEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12733840,
+   "old": "4154555348",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils16hasWebcamFeatureEv",
+   "symbol": "_ZN12VehicleUtils16hasWebcamFeatureEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12682816,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22hasMobileDashcamViewerEv",
+   "symbol": "_ZN12VehicleUtils22hasMobileDashcamViewerEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12683120,
+   "old": "5553488d35",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv",
+   "symbol": "_ZN12VehicleUtils26mobileDashcamViewerEnabledEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12733568,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSummonEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSummonEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12734256,
+   "old": "5553488d35",
+   "new": "b000c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv",
+   "symbol": "_ZN12VehicleUtils22webcamInteriorOnlyModeEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12793072,
+   "old": "4154555348",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsFeatureEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12793328,
+   "old": "55534883ec",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv",
+   "symbol": "_ZN12VehicleUtils24hasSentryPreviewsEnabledEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12731984,
+   "old": "4154555348",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20webcamSupportsSelfieEv",
+   "symbol": "_ZN12VehicleUtils20webcamSupportsSelfieEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12680928,
+   "old": "4154555348",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils20isCabinCameraEnabledEv",
+   "symbol": "_ZN12VehicleUtils20isCabinCameraEnabledEv"
+  },
+  {
+   "file": "QtCarServer",
+   "off": 12683872,
+   "old": "4154555348",
+   "new": "b001c39090",
+   "group": "webcam-unlock",
+   "label": "_ZN12VehicleUtils23remotePhotoboothEnabledEv",
+   "symbol": "_ZN12VehicleUtils23remotePhotoboothEnabledEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63987968,
+   "old": "55534883ec28",
+   "new": "b001c3909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils18hasFSDStopsControlEv",
+   "symbol": "_ZN12VehicleUtils18hasFSDStopsControlEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63988144,
+   "old": "415455534883ec20",
+   "new": "b001c39090909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv",
+   "symbol": "_ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63988320,
+   "old": "4883ec08",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils24isFSDStopsControlAllowedEv",
+   "symbol": "_ZN12VehicleUtils24isFSDStopsControlAllowedEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63855664,
+   "old": "55534883ec28",
+   "new": "b001c3909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils15hasFSDStopsMapsEv",
+   "symbol": "_ZN12VehicleUtils15hasFSDStopsMapsEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7697920,
+   "old": "55534883ec28",
+   "new": "b001c3909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils18hasFSDStopsControlEv",
+   "symbol": "_ZN12VehicleUtils18hasFSDStopsControlEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7698096,
+   "old": "415455534883ec20",
+   "new": "b001c39090909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv",
+   "symbol": "_ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7698272,
+   "old": "4883ec08",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils24isFSDStopsControlAllowedEv",
+   "symbol": "_ZN12VehicleUtils24isFSDStopsControlAllowedEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7565616,
+   "old": "55534883ec28",
+   "new": "b001c3909090",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils15hasFSDStopsMapsEv",
+   "symbol": "_ZN12VehicleUtils15hasFSDStopsMapsEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7667488,
+   "old": "4883ec08",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils23isStopsLocationApprovedEv",
+   "symbol": "_ZN12VehicleUtils23isStopsLocationApprovedEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 64081547,
+   "old": "48",
+   "new": "68",
+   "group": "drive-modes-tlssc",
+   "label": "TLSSC country bitmap (CN bit)",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63850464,
+   "old": "4883ec08",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils19isSmartShiftAllowedEv",
+   "symbol": "_ZN12VehicleUtils19isSmartShiftAllowedEv"
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 63850512,
+   "old": "55534883",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv",
+   "symbol": "_ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7560416,
+   "old": "4883ec08",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils19isSmartShiftAllowedEv",
+   "symbol": "_ZN12VehicleUtils19isSmartShiftAllowedEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7560464,
+   "old": "55534883",
+   "new": "b001c390",
+   "group": "drive-modes-tlssc",
+   "label": "_ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv",
+   "symbol": "_ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv"
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7901637,
+   "old": "83e07f",
+   "new": "83c880",
+   "group": "drive-modes-tlssc",
+   "label": "AP speed limit bit -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 7933774,
+   "old": "83e001",
+   "new": "31c090",
+   "group": "drive-modes-tlssc",
+   "label": "AP speed limit bit -> 0",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 10068871,
+   "old": "0f85e3000000",
+   "new": "909090909090",
+   "group": "drive-modes-tlssc",
+   "label": "ParkDataValue::updateValue jne -> nop",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarVAPI.so.1.0.0",
+   "off": 10070931,
+   "old": "f9f23e00",
+   "new": "011e3f00",
+   "group": "drive-modes-tlssc",
+   "label": "ParkSensorManager: PARK_USS_status -> PARK_AP_RUBBERBAND_status",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 66724381,
+   "old": "0f85bd000000",
+   "new": "909090909090",
+   "group": "drive-modes-tlssc",
+   "label": "AccelerationSwitch::switchLabels jne -> nop",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 66724453,
+   "old": "e8c6503bfe",
+   "new": "e9e9020000",
+   "group": "drive-modes-tlssc",
+   "label": "AccelerationSwitch::switchLabels skip Sport branch",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 66630330,
+   "old": "be03000000",
+   "new": "be02000000",
+   "group": "drive-modes-tlssc",
+   "label": "AccelerationSwitch::updatePosition mov esi,3 -> 2",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 66630384,
+   "old": "400fb6f68d4602c3",
+   "new": "b8020000009090c3",
+   "group": "drive-modes-tlssc",
+   "label": "AccelerationSwitch::requestToSwitchPosition -> return 2",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 68896799,
+   "old": "e8dc3a1afe",
+   "new": "b801000000",
+   "group": "drive-modes-tlssc",
+   "label": "setupControls hasTractionControlSlider call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 68900002,
+   "old": "e8592e1afe",
+   "new": "b801000000",
+   "group": "drive-modes-tlssc",
+   "label": "setupControls hasTractionControlSlider call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47448929,
+   "old": "c5f857c06685c90f85b2010000c5fa114318",
+   "new": "c7431800007a449090909090909090909090",
+   "group": "smart-summon-utils",
+   "label": "readDasSmartSummonMessage leash travel 1000.0f",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 47448961,
+   "old": "c5f857c06685c90f8582010000c5fa11431c",
+   "new": "c7431c00007a449090909090909090909090",
+   "group": "smart-summon-utils",
+   "label": "readDasSmartSummonMessage leash proximity 1000.0f",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarUtils.so.1.0.0",
+   "off": 4706215,
+   "old": "e8a474e3ff",
+   "new": "b801000000",
+   "group": "smart-summon-utils",
+   "label": "CarConfigChangeProcessRestarter::restartProcess call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48190834,
+   "old": "e8690956ff",
+   "new": "b801000000",
+   "group": "theater-video",
+   "label": "Boombox isCarParkedEbb call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48190971,
+   "old": "e8e00856ff",
+   "new": "b801000000",
+   "group": "theater-video",
+   "label": "Boombox isCarParkedEbb call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48190993,
+   "old": "e8ca0856ff",
+   "new": "b801000000",
+   "group": "theater-video",
+   "label": "Boombox isCarParkedEbb call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48191269,
+   "old": "e8b60756ff",
+   "new": "b801000000",
+   "group": "theater-video",
+   "label": "Boombox isCarParkedEbb call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48192264,
+   "old": "e8d30356ff",
+   "new": "b801000000",
+   "group": "theater-video",
+   "label": "Boombox isCarParkedEbb call -> 1",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48046378,
+   "old": "e8913d58ff",
+   "new": "31c0909090",
+   "group": "theater-video",
+   "label": "ExternalSoundDropdown::updateActiveState inDrivingGear call -> 0",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48046941,
+   "old": "e85e3b58ff",
+   "new": "31c0909090",
+   "group": "theater-video",
+   "label": "ExternalSoundDropdown::updateButtonAvailabilty inDrivingGear call -> 0",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48046949,
+   "old": "7504",
+   "new": "eb59",
+   "group": "theater-video",
+   "label": "ExternalSoundDropdown::updateButtonAvailabilty jne -> jmp",
+   "symbol": ""
+  },
+  {
+   "file": "libQtCarGUI.so.1.0.0",
+   "off": 48192517,
+   "old": "e8d61456ff",
+   "new": "e8b61456ff",
+   "group": "theater-video",
+   "label": "ExternalSpeakerSettings: call boomboxAllowed()",
+   "symbol": ""
+  }
+ ]
+}

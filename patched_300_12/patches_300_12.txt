@@ -1,0 +1,118 @@
+# 2026.26.300.12 patch table (generated from patches_300_12.json)
+# group | file | offset(hex) | new bytes | symbol/label
+# 200.11 sources re-located by exported symbol and instruction signature.
+
+## QtCarServer
+webcam-unlock      0x00c17ee0 b001c39090                       _ZN12VehicleUtils20isCabinCameraEnabledEv
+webcam-unlock      0x00c18640 b001c39090                       _ZN12VehicleUtils22hasMobileDashcamViewerEv
+webcam-unlock      0x00c18770 b001c39090                       _ZN12VehicleUtils26mobileDashcamViewerEnabledEv
+webcam-unlock      0x00c18a60 b001c39090                       _ZN12VehicleUtils23remotePhotoboothEnabledEv
+webcam-unlock      0x00c24650 b001c39090                       _ZN12VehicleUtils20webcamSupportsSelfieEv
+webcam-unlock      0x00c24b80 b001c39090                       _ZN12VehicleUtils21hasWebcamCapabilitiesEv
+webcam-unlock      0x00c24c80 b001c39090                       _ZN12VehicleUtils20webcamSupportsSummonEv
+webcam-unlock      0x00c24d90 b001c39090                       _ZN12VehicleUtils16hasWebcamFeatureEv
+webcam-unlock      0x00c24f30 b000c39090                       _ZN12VehicleUtils22webcamInteriorOnlyModeEv
+webcam-unlock      0x00c334f0 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsFeatureEv
+webcam-unlock      0x00c335f0 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsEnabledEv
+
+## libQtCarGUI.so.1.0.0
+ota-hide           0x026320f0 31c0c390                         _ZN20SoftwareInstallPopup9canUpdateEv
+ota-hide           0x026d1457 31d290                           ScheduleStatusBarItem::updateAvailableChanged setne->0
+ota-hide           0x02a98c90 c3909090                         _ZN21SoftwareUpdateManager11gearChangedEv
+fsd-control        0x02cd9cf0 b001c39090                       _ZN8DasUtils18hasFullSelfDrivingEv
+fsd-control        0x02cd9d70 b001c39090                       _ZN8DasUtils22fullSelfDrivingEnabledEv
+fsd-control        0x02cda240 b001c39090                       _ZN8DasUtils23startFsdFromParkEnabledEv
+theater-video      0x02d162b0 b001c39090909090909090909090     _ZN14TheaterManager14theaterAllowedEi
+smart-summon-utils 0x02d40361 c7431800007a449090909090909090909090 readDasSmartSummonMessage leash travel 1000.0f
+smart-summon-utils 0x02d40381 c7431c00007a449090909090909090909090 readDasSmartSummonMessage leash proximity 1000.0f
+theater-video      0x02dd212a 31c0909090                       ExternalSoundDropdown::updateActiveState inDrivingGear call -> 0
+theater-video      0x02dd235d 31c0909090                       ExternalSoundDropdown::updateButtonAvailabilty inDrivingGear call -> 0
+theater-video      0x02dd2365 eb59                             ExternalSoundDropdown::updateButtonAvailabilty jne -> jmp
+theater-video      0x02df5572 b801000000                       Boombox isCarParkedEbb call -> 1
+theater-video      0x02df55fb b801000000                       Boombox isCarParkedEbb call -> 1
+theater-video      0x02df5611 b801000000                       Boombox isCarParkedEbb call -> 1
+theater-video      0x02df5725 b801000000                       Boombox isCarParkedEbb call -> 1
+theater-video      0x02df5b08 b801000000                       Boombox isCarParkedEbb call -> 1
+theater-video      0x02df5c05 e8b61456ff                       ExternalSpeakerSettings: call boomboxAllowed()
+theater-video      0x0330a730 b801000000c3                     _ZN12VideoManager28allowVideoPlaybackInAllGearsEv
+ota-hide           0x034aeb79 31f69090                         SoftwareUpdateStatusItem::updateIcon setg->0
+webcam-unlock      0x035267f0 b001c39090                       _ZN14WebCamSettings11isAvailableEv
+vent-intro         0x03cdf210 b001c39090                       _ZN12VehicleUtils20supportsVehicleIntroEv
+theater-video      0x03ce2a40 b001c3909090                     _ZN12VehicleUtils27fullscreenAppsInGearAllowedEv
+fsd-control        0x03ce3b60 b001c39090                       _ZN12VehicleUtils9hasFsdAppEv
+fsd-control        0x03ce4680 b001c39090                       _ZN12VehicleUtils18allowAutoEnableFsdEv
+drive-modes-tlssc  0x03ce47e0 b001c390                         _ZN12VehicleUtils19isSmartShiftAllowedEv
+drive-modes-tlssc  0x03ce4810 b001c390                         _ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv
+drive-modes-tlssc  0x03ce5c30 b001c3909090                     _ZN12VehicleUtils15hasFSDStopsMapsEv
+webcam-unlock      0x03ce60d0 b001c39090                       _ZN12VehicleUtils20isCabinCameraEnabledEv
+webcam-unlock      0x03ce6620 b001c39090                       _ZN12VehicleUtils22hasMobileDashcamViewerEv
+webcam-unlock      0x03ce66a0 b001c39090                       _ZN12VehicleUtils26mobileDashcamViewerEnabledEv
+webcam-unlock      0x03ce68b0 b001c39090                       _ZN12VehicleUtils23remotePhotoboothEnabledEv
+webcam-unlock      0x03cf1260 b001c39090                       _ZN12VehicleUtils20webcamSupportsSelfieEv
+webcam-unlock      0x03cf15b0 b001c39090                       _ZN12VehicleUtils21hasWebcamCapabilitiesEv
+webcam-unlock      0x03cf1630 b001c39090                       _ZN12VehicleUtils20webcamSupportsSummonEv
+webcam-unlock      0x03cf1740 b001c39090                       _ZN12VehicleUtils16hasWebcamFeatureEv
+webcam-unlock      0x03cf18b0 b000c39090                       _ZN12VehicleUtils22webcamInteriorOnlyModeEv
+vent-intro         0x03cf83d0 b001c39090                       _ZN12VehicleUtils19supportsVentShutoffEv
+webcam-unlock      0x03cfdb00 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsFeatureEv
+webcam-unlock      0x03cfdb30 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsEnabledEv
+fsd-control        0x03d01e70 b001c39090                       _ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv
+fsd-control        0x03d05500 b001c39090                       _ZN12VehicleUtils13hasFSDControlEv
+drive-modes-tlssc  0x03d06100 b001c3909090                     _ZN12VehicleUtils18hasFSDStopsControlEv
+drive-modes-tlssc  0x03d061b0 b001c39090909090                 _ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv
+drive-modes-tlssc  0x03d06260 b001c390                         _ZN12VehicleUtils24isFSDStopsControlAllowedEv
+fsd-control        0x03d07650 b001c39090                       _ZN12VehicleUtils19hasStartFsdFromParkEv
+fsd-control        0x03d07760 b001c39090                       _ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv
+fsd-control        0x03d07800 b001c39090                       _ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv
+fsd-control        0x03d078a0 b001c39090                       _ZN12VehicleUtils25hasFsdDestinationBehaviorEv
+fsd-control        0x03d07aa0 b001c39090                       _ZN12VehicleUtils15allowFSDControlEv
+drive-modes-tlssc  0x03d1ce8b 68                               TLSSC country bitmap (CN bit)
+drive-modes-tlssc  0x03f8b2ba be02000000                       AccelerationSwitch::updatePosition mov esi,3 -> 2
+drive-modes-tlssc  0x03f8b2f0 b8020000009090c3                 AccelerationSwitch::requestToSwitchPosition -> return 2
+drive-modes-tlssc  0x03fa221d 909090909090                     AccelerationSwitch::switchLabels jne -> nop
+drive-modes-tlssc  0x03fa2265 e9e9020000                       AccelerationSwitch::switchLabels skip Sport branch
+drive-modes-tlssc  0x041b481f b801000000                       setupControls hasTractionControlSlider call -> 1
+drive-modes-tlssc  0x041b54a2 b801000000                       setupControls hasTractionControlSlider call -> 1
+
+## libQtCarUtils.so.1.0.0
+smart-summon-utils 0x0047cfa7 b801000000                       CarConfigChangeProcessRestarter::restartProcess call -> 1
+
+## libQtCarVAPI.so.1.0.0
+fsd-control        0x00735060 b001c39090                       _ZN12VehicleUtils9hasFsdAppEv
+fsd-control        0x00735b80 b001c39090                       _ZN12VehicleUtils18allowAutoEnableFsdEv
+drive-modes-tlssc  0x00735ce0 b001c390                         _ZN12VehicleUtils19isSmartShiftAllowedEv
+drive-modes-tlssc  0x00735d10 b001c390                         _ZN12VehicleUtils30isAutoshiftDriveReverseAllowedEv
+drive-modes-tlssc  0x00737130 b001c3909090                     _ZN12VehicleUtils15hasFSDStopsMapsEv
+webcam-unlock      0x007375d0 b001c39090                       _ZN12VehicleUtils20isCabinCameraEnabledEv
+webcam-unlock      0x00737b20 b001c39090                       _ZN12VehicleUtils22hasMobileDashcamViewerEv
+webcam-unlock      0x00737ba0 b001c39090                       _ZN12VehicleUtils26mobileDashcamViewerEnabledEv
+webcam-unlock      0x00737db0 b001c39090                       _ZN12VehicleUtils23remotePhotoboothEnabledEv
+webcam-unlock      0x00742760 b001c39090                       _ZN12VehicleUtils20webcamSupportsSelfieEv
+webcam-unlock      0x00742ab0 b001c39090                       _ZN12VehicleUtils21hasWebcamCapabilitiesEv
+webcam-unlock      0x00742b30 b001c39090                       _ZN12VehicleUtils20webcamSupportsSummonEv
+webcam-unlock      0x00742c40 b001c39090                       _ZN12VehicleUtils16hasWebcamFeatureEv
+webcam-unlock      0x00742db0 b000c39090                       _ZN12VehicleUtils22webcamInteriorOnlyModeEv
+webcam-unlock      0x0074f000 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsFeatureEv
+webcam-unlock      0x0074f030 b001c39090                       _ZN12VehicleUtils24hasSentryPreviewsEnabledEv
+drive-modes-tlssc  0x0074ff20 b001c390                         _ZN12VehicleUtils23isStopsLocationApprovedEv
+fsd-control        0x00753370 b001c39090                       _ZN12VehicleUtils33isCarLocalizedToFsdApprovedRegionEv
+fsd-control        0x00756a00 b001c39090                       _ZN12VehicleUtils13hasFSDControlEv
+drive-modes-tlssc  0x00757600 b001c3909090                     _ZN12VehicleUtils18hasFSDStopsControlEv
+drive-modes-tlssc  0x007576b0 b001c39090909090                 _ZN12VehicleUtils23hasFSDFollowCipvOnGreenEv
+drive-modes-tlssc  0x00757760 b001c390                         _ZN12VehicleUtils24isFSDStopsControlAllowedEv
+fsd-control        0x00758b50 b001c39090                       _ZN12VehicleUtils19hasStartFsdFromParkEv
+fsd-control        0x00758c60 b001c39090                       _ZN12VehicleUtils32enableStartFsdFromParkPreferenceEv
+fsd-control        0x00758d00 b001c39090                       _ZN12VehicleUtils27startFsdFromFsdPanelEnabledEv
+fsd-control        0x00758da0 b001c39090                       _ZN12VehicleUtils25hasFsdDestinationBehaviorEv
+fsd-control        0x00758fa0 b001c39090                       _ZN12VehicleUtils15allowFSDControlEv
+drive-modes-tlssc  0x007891c5 83c880                           AP speed limit bit -> 1
+drive-modes-tlssc  0x00790f4e 31c090                           AP speed limit bit -> 0
+fsd-control        0x00799930 b001c39090                       _ZN8DasUtils18hasFullSelfDrivingEv
+fsd-control        0x007999b0 b001c39090                       _ZN8DasUtils22fullSelfDrivingEnabledEv
+fsd-control        0x00799e80 b001c39090                       _ZN8DasUtils23startFsdFromParkEnabledEv
+drive-modes-tlssc  0x0099a387 909090909090                     ParkDataValue::updateValue jne -> nop
+drive-modes-tlssc  0x0099ab93 011e3f00                         ParkSensorManager: PARK_USS_status -> PARK_AP_RUBBERBAND_status
+
+## lane-smooth (separate build, see scripts/lane_smooth_300_12)
+# libApVizGodot.so.1.0.0: stock 101d587f.. + 18 legacy dd patches + lane_smooth code page + 10 routes + junction camera 3 sites
+# ap_visualization.zip: stock c87b77f9.. + shader/3 skin palette entries, 3899 entries total

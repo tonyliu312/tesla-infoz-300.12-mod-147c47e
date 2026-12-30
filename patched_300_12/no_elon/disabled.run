@@ -1,0 +1,5 @@
+#!/bin/sh
+#__no_elon_stub__
+exec 2>&1
+echo "no_elon: this service is disabled"
+exec /bin/sleep 2147483647
