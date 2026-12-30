@@ -13,15 +13,22 @@
 | `patched_300_12/README-300.12.md` | 详细说明：定位方式、站点映射、安装、回退、限制 |
 | `patched_300_12/patches_300_12.txt` | 103 条二进制补丁审计表（偏移 / 旧字节 / 新字节） |
 
-### 大文件：`ap_visualization.zip`
+### 大文件：`ap_visualization.zip`（不在 git 中）
 
-`ap_visualization.zip`（162,966,704 B，SHA-256 `21f48008…`）超过 GitHub 100 MiB 的单文件限制，
-放在 **Releases** 里：`v1.0-300.12` → `ap_visualization.zip`。
-下载后放进 `patched_300_12/`，再执行安装：
+`ap_visualization.zip`（162,966,704 B，SHA-256 `21f48008…`）超过 GitHub 100 MiB 的单文件限制，未提交进仓库。
+两种获取方式：
+
+1. 用仓库里的 `scripts/lane_smooth_300_12/_build_cz.py` 从 300.12 原厂 zip（SHA-256 `c87b77f9…`）重建，
+   步骤见 `scripts/README.md`；
+2. 或直接从你本地已生成的 `patched_300_12/ap_visualization.zip` 复制。
+
+生成后放进 `patched_300_12/`，期望哈希：
 
 ```text
 sha256: 21f48008967ac11fc1a382b255876edb7f3379e919b12381a275b110e69f9ba1
 ```
+
+（zlib 版本不同时哈希可能不同，zip 内容校验以 `verify_apviz_300_12.py` 的 CRC 检查为准。）
 
 ## 已包含的 300.12 改动
 
@@ -62,7 +69,7 @@ python scripts/verify_300_12.py        # 9 个原厂基线 + 103 条补丁 + 整
 python scripts/verify_apviz_300_12.py  # 18 处 dd + 10 条 route + 路口相机 + zip CRC
 ```
 
-整包 MANIFEST 是 `patched_300_12/SHA256SUMS.txt`（含 `ap_visualization.zip`，需先下载放入）。
+整包 MANIFEST 是 `patched_300_12/SHA256SUMS.txt`（含 `ap_visualization.zip`，需先重建/放入后再核对）。
 `scripts/README.md` 说明工具依赖（Python 3、pyelftools、capstone、keystone-engine、zig 0.13.0）与构建步骤。
 
 ## 说明

@@ -16,7 +16,8 @@
 | `odin/*.py` | — | 见 `SHA256SUMS.txt` |
 | `no_elon/disabled.run` | — | 见 `SHA256SUMS.txt` |
 
-整个目录的清单在 `SHA256SUMS.txt`。PC 侧一键复核：`python ..\scripts\verify_300_12.py`
+`ap_visualization.zip` 超过 GitHub 100 MiB 单文件限制，不随 git 分发；用 `_build_cz.py` 从 300.12 原厂 zip 重建
+（见第 3 节“重建”）。整个目录的清单在 `SHA256SUMS.txt`。PC 侧一键复核：`python ..\scripts\verify_300_12.py`
 （同时核对 9 个原厂基线和 103 条补丁计划）与 `python ..\scripts\verify_apviz_300_12.py`。
 
 ## 2. 包含的功能
